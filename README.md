@@ -4,9 +4,10 @@
 **Daniel-Aguiar85/Daniel-Aguiar85** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
+
 ### Hi there 👋
 
-![github-snake](../../blob/output/github-contribution-grid-snake.svg)
+![github-snake](/Daniel-Aguiar85/Daniel-Aguiar85/blob/output/github-contribution-grid-snake.svg?raw=true)
 
 
 
