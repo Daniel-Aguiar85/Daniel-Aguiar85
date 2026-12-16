@@ -7,7 +7,7 @@ Here are some ideas to get you started:
 
 ### Hi there 👋
 
-![github-snake](https://raw.githubusercontent.com/Daniel-Aguiar85/Daniel-Aguiar85/refs/heads/output/github-contribution-grid-snake.svg)
+![github-snake](https://raw.githubusercontent.com/Daniel-Aguiar85/Daniel-Aguiar85/refs/heads/output/github-contribution-grid-snake-dark.svg)
 
 
 
